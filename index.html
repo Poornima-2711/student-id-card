@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div id="container">
+
+    <h1>Student Card Generator</h1>
+
+    <form id="form">
+
+        <label>Student Name:</label><br>
+        <input type="text" id="studentName" placeholder="Enter Student Name"><br><br>
+
+        <label>Student ID:</label><br>
+        <input type="text" id="studentId" placeholder="Example: 4MR22CS021"><br><br>
+
+        <label>Branch:</label><br>
+        <select id="branch">
+            <option value="">-- Select Branch --</option>
+            <option value="CSE">Computer Science</option>
+            <option value="ECE">Electronics and Communication</option>
+            <option value="ME">Mechanical Engineering</option>
+            <option value="CV">Civil Engineering</option>
+        </select><br><br>
+
+        <button type="submit">Generate Card</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
